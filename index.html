@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  
+  <title>Saher Marzouk | Pro Network Engineer</title>
+  <meta name="description" content="Portfolio of Saher Marzouk, Communications Engineer, Cybersecurity Specialist, and Programmer.">
+  <meta property="og:title" content="Saher Marzouk | Pro Network Engineer">
+  <meta property="og:description" content="Communications Engineer, Cybersecurity Specialist, and Programmer.">
+  <meta property="og:image" content="saher.png">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+
+  <div class="background-fx"></div>
+
+  <div class="menu-toggle-btn" id="menuToggle">
+    <i class="fas fa-bars"></i>
+  </div>
+
+  <div class="nav-controls">
+      <button class="theme-btn" id="themeBtn"><i class="fas fa-moon"></i></button>
+      <button class="action-btn" id="langBtn">عربي</button>
+  </div>
+
+  <div class="overlay" id="overlay"></div>
+
+  <nav class="navbar" id="sidebar">
+    <div class="logo-area">
+      <img src="SAHER-LOGO.png" alt="Logo" class="my-logo" onerror="this.src='https://cdn-icons-png.flaticon.com/512/5968/5968603.png'">
+      <div class="logo">Saher<span>.</span></div>
+    </div>
+
+    <div class="nav-links">
+      <a href="#about-detailed" class="nav-item" data-i18n="nav_about">About</a>
+      <a href="#skills" class="nav-item" data-i18n="nav_skills">Skills</a>
+      <a href="#tools" class="nav-item" data-i18n="nav_tools">Tools</a>
+      <a href="#projects" class="nav-item" data-i18n="nav_projects">Projects</a>
+      <a href="#certs" class="nav-item" data-i18n="nav_certs">Certificates</a>
+      <a href="#contact" class="nav-item" data-i18n="nav_contact">Contact</a>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <h2 data-i18n="hero_welcome">HELLO, I'M</h2>
+        <h1 id="heroName">Saher Marzouk</h1>
+        
+        <div class="typewriter-box">
+            <span id="typewriter"></span><span class="cursor">|</span>
+        </div>
+
+        <div class="btn-group" style="display: flex; gap: 15px; margin-bottom: 40px; flex-wrap: wrap; justify-content: center;">
+           <a href="#" id="heroCV" class="action-btn" target="_blank">
+              <i class="fas fa-download"></i> <span data-i18n="btn_cv">Download CV</span>
+           </a>
+           
+           <a href="#projects" class="action-btn" style="background: transparent; border: 1px solid var(--secondary); color: var(--secondary);">
+              <i class="fas fa-project-diagram"></i> <span data-i18n="btn_proj">View Projects</span>
+           </a>
+
+           <a href="#certs" class="action-btn" style="background: transparent; border: 1px solid var(--primary); color: var(--primary);">
+              <i class="fas fa-certificate"></i> <span data-i18n="btn_certs">Certificates</span>
+           </a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper reveal">
+        <div class="image-glow"></div>
+        <img src="saher.png" alt="Saher" class="hero-img" onerror="this.src='https://assets.codepen.io/1462889/profile-pic-placeholder.png'">
+      </div>
+    </div>
+  </section>
+
+  <section id="about-detailed" class="reveal">
+      <div class="container">
+          <div class="section-head"><h2><span data-i18n="nav_about">About Me</span></h2></div>
+          <div class="about-detailed-box" id="detailedBio"></div>
+      </div>
+  </section>
+
+  <section id="skills" class="reveal">
+    <div class="container">
+      <div class="section-head"><h2><span data-i18n="nav_skills">Technical Skills</span></h2></div>
+      <div class="grid-4" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <section id="tools" class="reveal">
+    <div class="container">
+      <div class="section-head"><h2><span data-i18n="nav_tools">Tools I Use</span></h2></div>
+      <div class="grid-4" id="toolsGrid"></div>
+    </div>
+  </section>
+
+  <section id="projects" class="reveal">
+    <div class="container">
+      <div class="section-head"><h2><span data-i18n="nav_projects">Network Projects</span></h2></div>
+      <div class="grid-3" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <section id="certs" class="reveal">
+    <div class="container">
+      <div class="section-head"><h2><span data-i18n="nav_certs">Certificates</span></h2></div>
+      <div class="grid-3" id="certsGrid"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <div class="container">
+      <div class="section-head"><h2><span data-i18n="nav_contact">Get In Touch</span></h2></div>
+      <div class="contact-container">
+          <div class="contact-info-box">
+              <a href="mailto:sahermarzouk655@gmail.com" class="contact-item">
+                  <i class="fas fa-envelope"></i>
+                  <div><strong data-i18n="lbl_email">Email:</strong><p>sahermarzouk655@gmail.com</p></div>
+              </a>
+              <a href="https://wa.me/201227059980" target="_blank" class="contact-item">
+                  <i class="fab fa-whatsapp"></i>
+                  <div><strong data-i18n="lbl_whatsapp">WhatsApp:</strong><p data-i18n="lbl_chat">Chat directly</p></div>
+              </a>
+          </div>
+
+          <div class="tech-card" style="display: block; cursor: default;">
+            <form id="contact-form">
+                <input type="text" name="name" id="from_name" placeholder="Name" required>
+                <input type="email" name="email" id="email_id" placeholder="Email" required>
+                <textarea name="message" id="message" rows="4" placeholder="Message" required></textarea>
+                <button type="submit" class="action-btn" style="width:100%; justify-content:center;" data-i18n="btn_send">Send Message 🚀</button>
+            </form>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-content">
+       <div style="font-weight:bold;">© 2026 Saher Marzouk - <span data-i18n="rights">All Rights Reserved</span></div>
+       
+       <div class="social-group" style="display:flex; gap:15px;">
+          <a href="https://www.linkedin.com/in/saherehab/" target="_blank" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/sahermarzouk?tab=repositories" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+          <a href="https://wa.me/201227059980" target="_blank" class="social-link"><i class="fab fa-whatsapp"></i></a>
+       </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
